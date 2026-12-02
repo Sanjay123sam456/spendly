@@ -1,0 +1,252 @@
+/* ------------------------------------------------------------------ */
+/* Landing page — Hero section                                         */
+/* ------------------------------------------------------------------ */
+
+.hero.hero-centered {
+    display: block;
+    background: #ffffff;
+    max-width: none;
+    margin: 0;
+    padding: 4rem 1.5rem 3rem;
+    text-align: center;
+}
+
+.hero-centered .hero-inner {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+/* Badge pill */
+.hero-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    background: #e6f6ef;
+    border: 1px solid #c6eadb;
+    color: #1a6b4c;
+    font-size: 0.72rem;
+    font-weight: 500;
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    margin-bottom: 1.75rem;
+}
+
+.hero-pill-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #1f9d6e;
+}
+
+/* Heading */
+.hero-centered .hero-heading {
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: clamp(2.25rem, 5vw, 3.25rem);
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    color: #111111;
+    margin-bottom: 1.25rem;
+}
+
+.hero-heading-accent {
+    display: block;
+    color: #1f9d6e;
+}
+
+/* Subtitle */
+.hero-centered .hero-lead {
+    font-size: 1rem;
+    color: #4a4a4a;
+    line-height: 1.6;
+    max-width: 470px;
+    margin: 0 auto 2rem;
+}
+
+/* Buttons */
+.hero-centered .hero-actions {
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 3rem;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #111111;
+    color: #ffffff;
+    font-size: 0.88rem;
+    font-weight: 500;
+    padding: 0.7rem 1.1rem;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.hero-btn:hover { background: #1f9d6e; }
+
+/* Dashboard preview */
+.hero-preview {
+    max-width: 640px;
+    margin: 0 auto;
+    background: #f7f7f5;
+    border: 1px solid #e6e6e2;
+    border-radius: 12px;
+    padding: 0.9rem 0.9rem 1rem;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+    text-align: left;
+}
+
+.hero-preview-dots {
+    display: flex;
+    gap: 0.4rem;
+    margin-bottom: 0.9rem;
+}
+
+.hero-preview-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.hero-preview-dots span:nth-child(1) { background: #f1867a; }
+.hero-preview-dots span:nth-child(2) { background: #f4c46a; }
+.hero-preview-dots span:nth-child(3) { background: #8fd9b6; }
+
+.hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.6rem;
+    margin-bottom: 0.6rem;
+}
+
+.hero-stat,
+.hero-bars {
+    background: #ffffff;
+    border: 1px solid #ececea;
+    border-radius: 8px;
+}
+
+.hero-stat { padding: 0.8rem 0.85rem; }
+
+.hero-stat-label {
+    font-size: 0.68rem;
+    color: #6b6b6b;
+    margin-bottom: 0.3rem;
+}
+
+.hero-stat-value {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #111111;
+    line-height: 1.2;
+}
+
+.hero-stat-note {
+    font-size: 0.66rem;
+    color: #8a8a8a;
+    margin-top: 0.2rem;
+}
+
+.hero-stat-note.is-up   { color: #c0392b; }
+.hero-stat-note.is-good { color: #1f9d6e; }
+
+.hero-bars {
+    padding: 0.75rem 0.85rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.hero-bar-row {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.hero-bar-label {
+    font-size: 0.7rem;
+    color: #4a4a4a;
+}
+
+.hero-bar-track {
+    height: 6px;
+    background: #efefec;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.hero-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+}
+
+.hero-bar-fill.is-food   { width: 72%; background: #eaa53a; }
+.hero-bar-fill.is-travel { width: 48%; background: #3d86d8; }
+.hero-bar-fill.is-bills  { width: 38%; background: #8a6bd6; }
+
+@media (max-width: 600px) {
+    .hero-stats { grid-template-columns: 1fr; }
+    .hero-centered .hero-actions { flex-wrap: wrap; }
+}
+
+/* ------------------------------------------------------------------ */
+/* "See how it works" video modal                                      */
+/* ------------------------------------------------------------------ */
+
+.video-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    background: rgba(15, 15, 15, 0.7);
+}
+
+.video-modal.is-open { display: flex; }
+
+.video-modal-box {
+    position: relative;
+    width: 100%;
+    max-width: 860px;
+    background: #111111;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.video-modal-frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.video-modal-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.video-modal-close {
+    position: absolute;
+    top: -2.5rem;
+    right: 0;
+    width: 2rem;
+    height: 2rem;
+    border: none;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #111111;
+    font-size: 1.4rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.video-modal-close:hover {
+    background: #1f9d6e;
+    color: #ffffff;
+}
