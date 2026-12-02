@@ -570,6 +570,11 @@ a { color: inherit; text-decoration: none; }
     line-height: 1.75;
 }
 
+.legal-block strong {
+    color: var(--ink-soft);
+    font-weight: 600;
+}
+
 .legal-block p + p,
 .legal-block p + ul { margin-top: 0.5rem; }
 
