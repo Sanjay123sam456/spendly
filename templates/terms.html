@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions — Spendly{% endblock %}
+
+{% block content %}
+
+<section class="legal-section">
+    <div class="legal-container">
+
+        <div class="legal-header">
+            <span class="legal-badge">Legal</span>
+            <h1 class="legal-title">Terms and <em>Conditions</em></h1>
+            <p class="legal-updated">Last updated: December 2026</p>
+        </div>
+
+        <div class="legal-card">
+
+            <p class="legal-intro">Welcome to Spendly. By creating an account or using Spendly, you agree to these Terms and Conditions. If you do not agree, please do not use the service.</p>
+
+            <div class="legal-block">
+                <h2><span class="legal-num">01</span> About Spendly</h2>
+                <p>Spendly is a personal expense tracker that helps you record, organise and review your spending. It is a record-keeping tool only and does not provide financial, tax or investment advice.</p>
+            </div>
+
+            <div class="legal-block">
+                <h2><span class="legal-num">02</span> Your Account</h2>
+                <ul>
+                    <li>You must provide accurate information when you register.</li>
+                    <li>You are responsible for keeping your password secure and for all activity under your account.</li>
+                    <li>Tell us right away if you suspect unauthorised use of your account.</li>
+                </ul>
+            </div>
+
+            <div class="legal-block">
+                <h2><span class="legal-num">03</span> Acceptable Use</h2>
+                <p>You agree not to:</p>
+                <ul>
+                    <li>Use Spendly for any unlawful purpose.</li>
+                    <li>Try to access other users' accounts or data.</li>
+                    <li>Interfere with or disrupt the service, or attempt to break its security.</li>
+                </ul>
+            </div>
+
+            <div class="legal-block">
+                <h2><span class="legal-num">04</span> Your Data</h2>
+                <p>The expenses and other information you enter remain yours. We use your data only to run and improve Spendly, as described in our Privacy Policy. You can delete your expenses or account at any time.</p>
+            </div>
+
+            <div class="legal-block">
+                <h2><span class="legal-num">05</span> Accuracy</h2>
+                <p>Totals, summaries and reports in Spendly are based on the data you enter. We are not responsible for errors caused by incorrect or incomplete entries.</p>
+            </div>
+
+            <div class="legal-block">
+                <h2><span class="legal-num">06</span> Availability</h2>
+                <p>We aim to keep Spendly available and working smoothly, but we do not guarantee it will be uninterrupted or error-free. We may change, suspend or stop any part of the service at any time.</p>
+            </div>
+
+            <div class="legal-block">
+                <h2><span class="legal-num">07</span> Limitation of Liability</h2>
+                <p>Spendly is provided "as is". To the fullest extent allowed by law, we are not liable for any loss of data, money or profits arising from your use of the service.</p>
+            </div>
+
+            <div class="legal-block">
+                <h2><span class="legal-num">08</span> Termination</h2>
+                <p>We may suspend or close accounts that break these terms. You may stop using Spendly and delete your account at any time.</p>
+            </div>
+
+            <div class="legal-block">
+                <h2><span class="legal-num">09</span> Changes to These Terms</h2>
+                <p>We may update these terms from time to time. Continuing to use Spendly after changes are posted means you accept the updated terms.</p>
+            </div>
+
+            <div class="legal-block">
+                <h2><span class="legal-num">10</span> Contact</h2>
+                <p>If you have questions about these terms, please contact the Spendly team.</p>
+            </div>
+
+        </div>
+
+        <p class="legal-back">
+            <a href="{{ url_for('landing') }}">← Back to home</a>
+        </p>
+
+    </div>
+</section>
+
+{% endblock %}
